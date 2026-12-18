@@ -8,7 +8,7 @@ public:
             if(!isalnum(s[l]))
             {
                 l++;
-            }
+              }
             else if(!isalnum(s[r]))
             {
                 r--;
