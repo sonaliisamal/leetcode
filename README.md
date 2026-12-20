@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sonaliisamal/leetcode/tree/master/0011-container-with-most-water) |
+| [0035-search-insert-position](https://github.com/sonaliisamal/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/sonaliisamal/leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/sonaliisamal/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sonaliisamal/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/sonaliisamal/leetcode/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sonaliisamal/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sonaliisamal/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/sonaliisamal/leetcode/tree/master/0704-binary-search) |
