@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0011-container-with-most-water](https://github.com/sonaliisamal/leetcode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/sonaliisamal/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/sonaliisamal/leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/sonaliisamal/leetcode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/sonaliisamal/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sonaliisamal/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sonaliisamal/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sonaliisamal/leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/sonaliisamal/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sonaliisamal/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/sonaliisamal/leetcode/tree/master/0392-is-subsequence) |
 ## Sliding Window
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/sonaliisamal/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/sonaliisamal/leetcode/tree/master/0169-majority-element) |
 ## Counting
 |  |
